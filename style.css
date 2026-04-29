@@ -1,0 +1,72 @@
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Page background */
+body {
+    background-color: #e8eaff; /* light periwinkle */
+    font-family: 'Verdana', sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #6c79d6; /* deeper periwinkle */
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main section */
+section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(108, 121, 214, 0.25); /* soft purple shadow */
+}
+
+/* Headings */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 20px;
+    color: #4a56b3; /* darker periwinkle text */
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: left;
+    color: #333;
+}
+
+/* Images */
+img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+/* Citation text */
+.citation {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* List styling */
+ul {
+    list-style: square;
+    margin-left: 25px;
+    padding: 10px;
+    color: #4a56b3;
+}
